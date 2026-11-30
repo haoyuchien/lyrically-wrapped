@@ -1,0 +1,10 @@
+# data: only the processed parquets are versioned (via Git LFS, see .gitattributes);
+# raw data must be downloaded separately
+data/*
+!data/processed/
+data/processed/*
+!data/processed/*.parquet
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
