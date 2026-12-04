@@ -29,7 +29,7 @@ data/raw/
 
 | Source | Used for | Link to Download |
 |---|---|---|
-| Pplaylist2vec (Spotify playlist)) | playlists, tracks, artists | https://zenodo.org/records/5002584 |
+| Pplaylist2vec (Spotify playlist) | playlists, tracks, artists | https://zenodo.org/records/5002584 |
 | WASABI Lyric Corpus 2.0 | lyrics, genres, emotion tags | https://zenodo.org/records/5603369 |
 | NRC VAD Lexicon v2.1 (NRC-VAD) | valence, arousal, dominance | https://saifmohammad.com/WebPages/nrc-vad.html |
 | NRC Emotion Intensity Lexicon v1 (NRC-EIL) | eight emotion intensities | https://saifmohammad.com/WebPages/AffectIntensity.htm |
